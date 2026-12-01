@@ -4154,8 +4154,8 @@
     "away_score": null,
     "completed": false,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "in",
+    "status": "STATUS_IN_PROGRESS"
   },
   {
     "id": "401910062",
@@ -4168,8 +4168,8 @@
     "away_score": null,
     "completed": false,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "in",
+    "status": "STATUS_IN_PROGRESS"
   },
   {
     "id": "401910063",
@@ -4182,8 +4182,8 @@
     "away_score": null,
     "completed": false,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "in",
+    "status": "STATUS_IN_PROGRESS"
   },
   {
     "id": "401910064",
@@ -4196,8 +4196,8 @@
     "away_score": null,
     "completed": false,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "in",
+    "status": "STATUS_IN_PROGRESS"
   },
   {
     "id": "401910065",
@@ -4210,8 +4210,8 @@
     "away_score": null,
     "completed": false,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "in",
+    "status": "STATUS_IN_PROGRESS"
   },
   {
     "id": "401910066",
@@ -4224,8 +4224,8 @@
     "away_score": null,
     "completed": false,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "in",
+    "status": "STATUS_IN_PROGRESS"
   },
   {
     "id": "401910067",

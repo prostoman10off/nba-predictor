@@ -2362,5 +2362,17 @@
     "away_elo": 1549.5322806582362,
     "home_probability": 0.607252448891574,
     "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
+  },
+  {
+    "game_id": "401937096",
+    "saved_at": "2026-12-04T20:48:36.740497+00:00",
+    "source_sync": "2026-12-04T20:48:36.739685+00:00",
+    "starts_at": "2026-12-06T20:30:00+00:00",
+    "home_name": "Houston Rockets",
+    "away_name": "Phoenix Suns",
+    "home_elo": 1588.468195779664,
+    "away_elo": 1482.7656652424841,
+    "home_probability": 0.7218908809316213,
+    "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
   }
 ]

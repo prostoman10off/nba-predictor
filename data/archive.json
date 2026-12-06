@@ -2446,5 +2446,53 @@
     "away_elo": 1368.7089406048142,
     "home_probability": 0.7674332652365492,
     "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
+  },
+  {
+    "game_id": "401937103",
+    "saved_at": "2026-12-06T07:30:02.813133+00:00",
+    "source_sync": "2026-12-06T07:30:02.812520+00:00",
+    "starts_at": "2026-12-08T00:00:00+00:00",
+    "home_name": "Indiana Pacers",
+    "away_name": "Miami Heat",
+    "home_elo": 1466.8696241623516,
+    "away_elo": 1567.4824701994648,
+    "home_probability": 0.4418181743146407,
+    "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
+  },
+  {
+    "game_id": "401937104",
+    "saved_at": "2026-12-06T07:30:02.813140+00:00",
+    "source_sync": "2026-12-06T07:30:02.812520+00:00",
+    "starts_at": "2026-12-08T00:30:00+00:00",
+    "home_name": "Toronto Raptors",
+    "away_name": "Charlotte Hornets",
+    "home_elo": 1457.1994086052491,
+    "away_elo": 1414.1895368754438,
+    "home_probability": 0.6440468813737162,
+    "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
+  },
+  {
+    "game_id": "401937105",
+    "saved_at": "2026-12-06T07:30:02.813144+00:00",
+    "source_sync": "2026-12-06T07:30:02.812520+00:00",
+    "starts_at": "2026-12-08T01:00:00+00:00",
+    "home_name": "Chicago Bulls",
+    "away_name": "Brooklyn Nets",
+    "home_elo": 1469.0306899175068,
+    "away_elo": 1439.9666934163636,
+    "home_probability": 0.6254376991332683,
+    "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
+  },
+  {
+    "game_id": "401937106",
+    "saved_at": "2026-12-06T07:30:02.813148+00:00",
+    "source_sync": "2026-12-06T07:30:02.812520+00:00",
+    "starts_at": "2026-12-08T01:00:00+00:00",
+    "home_name": "New Orleans Pelicans",
+    "away_name": "Golden State Warriors",
+    "home_elo": 1431.337990732332,
+    "away_elo": 1499.284033827034,
+    "home_probability": 0.488566718132875,
+    "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
   }
 ]

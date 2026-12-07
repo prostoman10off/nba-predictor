@@ -2494,5 +2494,29 @@
     "away_elo": 1499.284033827034,
     "home_probability": 0.488566718132875,
     "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
+  },
+  {
+    "game_id": "401937079",
+    "saved_at": "2026-12-07T08:05:51.328564+00:00",
+    "source_sync": "2026-12-07T08:05:51.327641+00:00",
+    "starts_at": "2026-12-09T00:00:00+00:00",
+    "home_name": "Atlanta Hawks",
+    "away_name": "Boston Celtics",
+    "home_elo": 1552.5209373139119,
+    "away_elo": 1553.781361220024,
+    "home_probability": 0.5837367360703649,
+    "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
+  },
+  {
+    "game_id": "401937080",
+    "saved_at": "2026-12-07T08:05:51.328572+00:00",
+    "source_sync": "2026-12-07T08:05:51.327641+00:00",
+    "starts_at": "2026-12-09T02:30:00+00:00",
+    "home_name": "Memphis Grizzlies",
+    "away_name": "San Antonio Spurs",
+    "home_elo": 1561.6773296360677,
+    "away_elo": 1595.7142121574202,
+    "home_probability": 0.5372945346719192,
+    "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
   }
 ]

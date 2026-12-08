@@ -4710,12 +4710,12 @@
     "home_name": "Indiana Pacers",
     "away_id": "14",
     "away_name": "Miami Heat",
-    "home_score": null,
-    "away_score": null,
-    "completed": false,
+    "home_score": 138,
+    "away_score": 110,
+    "completed": true,
     "neutral": false,
-    "state": "in",
-    "status": "STATUS_END_PERIOD"
+    "state": "post",
+    "status": "STATUS_FINAL"
   },
   {
     "id": "401937104",
@@ -4724,12 +4724,12 @@
     "home_name": "Toronto Raptors",
     "away_id": "30",
     "away_name": "Charlotte Hornets",
-    "home_score": null,
-    "away_score": null,
-    "completed": false,
+    "home_score": 117,
+    "away_score": 111,
+    "completed": true,
     "neutral": false,
-    "state": "in",
-    "status": "STATUS_HALFTIME"
+    "state": "post",
+    "status": "STATUS_FINAL"
   },
   {
     "id": "401937105",
@@ -4738,12 +4738,12 @@
     "home_name": "Chicago Bulls",
     "away_id": "17",
     "away_name": "Brooklyn Nets",
-    "home_score": null,
-    "away_score": null,
-    "completed": false,
+    "home_score": 91,
+    "away_score": 118,
+    "completed": true,
     "neutral": false,
-    "state": "in",
-    "status": "STATUS_IN_PROGRESS"
+    "state": "post",
+    "status": "STATUS_FINAL"
   },
   {
     "id": "401937106",
@@ -4752,12 +4752,12 @@
     "home_name": "New Orleans Pelicans",
     "away_id": "9",
     "away_name": "Golden State Warriors",
-    "home_score": null,
-    "away_score": null,
-    "completed": false,
+    "home_score": 119,
+    "away_score": 120,
+    "completed": true,
     "neutral": false,
-    "state": "in",
-    "status": "STATUS_IN_PROGRESS"
+    "state": "post",
+    "status": "STATUS_FINAL"
   },
   {
     "id": "401937079",
@@ -4966,6 +4966,20 @@
     "away_score": null,
     "completed": false,
     "neutral": false,
+    "state": "pre",
+    "status": "STATUS_SCHEDULED"
+  },
+  {
+    "id": "401909456",
+    "start": "2026-12-12T01:00:00+00:00",
+    "home_id": "-1",
+    "home_name": "TBD",
+    "away_id": "-2",
+    "away_name": "TBD",
+    "home_score": null,
+    "away_score": null,
+    "completed": false,
+    "neutral": true,
     "state": "pre",
     "status": "STATUS_SCHEDULED"
   }

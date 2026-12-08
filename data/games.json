@@ -4714,8 +4714,8 @@
     "away_score": null,
     "completed": false,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "in",
+    "status": "STATUS_END_PERIOD"
   },
   {
     "id": "401937104",
@@ -4728,8 +4728,8 @@
     "away_score": null,
     "completed": false,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "in",
+    "status": "STATUS_HALFTIME"
   },
   {
     "id": "401937105",
@@ -4742,8 +4742,8 @@
     "away_score": null,
     "completed": false,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "in",
+    "status": "STATUS_IN_PROGRESS"
   },
   {
     "id": "401937106",
@@ -4756,8 +4756,8 @@
     "away_score": null,
     "completed": false,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "in",
+    "status": "STATUS_IN_PROGRESS"
   },
   {
     "id": "401937079",

@@ -2686,5 +2686,17 @@
     "away_elo": 1606.4601028508587,
     "home_probability": 0.441262943838706,
     "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
+  },
+  {
+    "game_id": "401910090",
+    "saved_at": "2026-12-10T22:39:50.795331+00:00",
+    "source_sync": "2026-12-10T22:39:50.793829+00:00",
+    "starts_at": "2026-12-12T22:00:00+00:00",
+    "home_name": "Memphis Grizzlies",
+    "away_name": "Milwaukee Bucks",
+    "home_elo": 1550.9314389426293,
+    "away_elo": 1410.3919230492802,
+    "home_probability": 0.7603133580117111,
+    "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
   }
 ]

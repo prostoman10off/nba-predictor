@@ -2674,5 +2674,17 @@
     "away_elo": 1594.0303781610316,
     "home_probability": 0.3332797961734962,
     "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
+  },
+  {
+    "game_id": "401909456",
+    "saved_at": "2026-12-10T02:59:27.563038+00:00",
+    "source_sync": "2026-12-10T02:59:27.562325+00:00",
+    "starts_at": "2026-12-12T01:00:00+00:00",
+    "home_name": "Boston Celtics",
+    "away_name": "San Antonio Spurs",
+    "home_elo": 1565.4560959414314,
+    "away_elo": 1606.4601028508587,
+    "home_probability": 0.441262943838706,
+    "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
   }
 ]

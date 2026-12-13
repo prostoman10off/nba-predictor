@@ -4990,12 +4990,12 @@
     "home_name": "Memphis Grizzlies",
     "away_id": "15",
     "away_name": "Milwaukee Bucks",
-    "home_score": null,
-    "away_score": null,
-    "completed": false,
+    "home_score": 136,
+    "away_score": 103,
+    "completed": true,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "post",
+    "status": "STATUS_FINAL"
   },
   {
     "id": "401910091",
@@ -5004,12 +5004,12 @@
     "home_name": "Washington Wizards",
     "away_id": "30",
     "away_name": "Charlotte Hornets",
-    "home_score": null,
-    "away_score": null,
-    "completed": false,
+    "home_score": 90,
+    "away_score": 96,
+    "completed": true,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "post",
+    "status": "STATUS_FINAL"
   },
   {
     "id": "401910092",
@@ -5018,12 +5018,12 @@
     "home_name": "Philadelphia 76ers",
     "away_id": "19",
     "away_name": "Orlando Magic",
-    "home_score": null,
-    "away_score": null,
-    "completed": false,
+    "home_score": 100,
+    "away_score": 118,
+    "completed": true,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "post",
+    "status": "STATUS_FINAL"
   },
   {
     "id": "401910093",
@@ -5032,12 +5032,12 @@
     "home_name": "Cleveland Cavaliers",
     "away_id": "9",
     "away_name": "Golden State Warriors",
-    "home_score": null,
-    "away_score": null,
-    "completed": false,
+    "home_score": 106,
+    "away_score": 116,
+    "completed": true,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "post",
+    "status": "STATUS_FINAL"
   },
   {
     "id": "401910094",
@@ -5046,12 +5046,12 @@
     "home_name": "Miami Heat",
     "away_id": "18",
     "away_name": "New York Knicks",
-    "home_score": null,
-    "away_score": null,
-    "completed": false,
+    "home_score": 104,
+    "away_score": 98,
+    "completed": true,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "post",
+    "status": "STATUS_FINAL"
   },
   {
     "id": "401910095",
@@ -5064,8 +5064,8 @@
     "away_score": null,
     "completed": false,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "in",
+    "status": "STATUS_IN_PROGRESS"
   },
   {
     "id": "401910096",
@@ -5078,8 +5078,8 @@
     "away_score": null,
     "completed": false,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "in",
+    "status": "STATUS_IN_PROGRESS"
   },
   {
     "id": "401910097",
@@ -5092,8 +5092,8 @@
     "away_score": null,
     "completed": false,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "in",
+    "status": "STATUS_HALFTIME"
   },
   {
     "id": "401910098",

@@ -2986,5 +2986,29 @@
     "away_elo": 1414.125099277958,
     "home_probability": 0.7875126892077859,
     "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
+  },
+  {
+    "game_id": "401910115",
+    "saved_at": "2026-12-14T14:00:47.528131+00:00",
+    "source_sync": "2026-12-14T14:00:47.526595+00:00",
+    "starts_at": "2026-12-16T01:00:00+00:00",
+    "home_name": "Cleveland Cavaliers",
+    "away_name": "San Antonio Spurs",
+    "home_elo": 1450.56027307878,
+    "away_elo": 1599.14808911014,
+    "home_probability": 0.37520466972320365,
+    "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
+  },
+  {
+    "game_id": "401910116",
+    "saved_at": "2026-12-14T14:00:47.528139+00:00",
+    "source_sync": "2026-12-14T14:00:47.526595+00:00",
+    "starts_at": "2026-12-16T04:00:00+00:00",
+    "home_name": "Portland Trail Blazers",
+    "away_name": "Denver Nuggets",
+    "home_elo": 1531.8105214380707,
+    "away_elo": 1521.8504112985306,
+    "home_probability": 0.5993416579536812,
+    "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
   }
 ]

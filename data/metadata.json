@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20T04:57:45.598130+00:00",
+  "updated_at": "2026-12-20T12:12:45.771112+00:00",
   "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0",
-  "games_count": 438,
+  "games_count": 453,
   "completed_count": 415,
   "forecasts_count": 20,
   "archive_count": 303,

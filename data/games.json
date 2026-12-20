@@ -5760,12 +5760,12 @@
     "home_name": "Charlotte Hornets",
     "away_id": "22",
     "away_name": "Portland Trail Blazers",
-    "home_score": null,
-    "away_score": null,
-    "completed": false,
+    "home_score": 108,
+    "away_score": 119,
+    "completed": true,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "post",
+    "status": "STATUS_FINAL"
   },
   {
     "id": "401910146",
@@ -5774,12 +5774,12 @@
     "home_name": "Atlanta Hawks",
     "away_id": "19",
     "away_name": "Orlando Magic",
-    "home_score": null,
-    "away_score": null,
-    "completed": false,
+    "home_score": 99,
+    "away_score": 91,
+    "completed": true,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "post",
+    "status": "STATUS_FINAL"
   },
   {
     "id": "401910147",
@@ -5788,12 +5788,12 @@
     "home_name": "Dallas Mavericks",
     "away_id": "4",
     "away_name": "Chicago Bulls",
-    "home_score": null,
-    "away_score": null,
-    "completed": false,
+    "home_score": 128,
+    "away_score": 107,
+    "completed": true,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "post",
+    "status": "STATUS_FINAL"
   },
   {
     "id": "401910148",
@@ -5802,12 +5802,12 @@
     "home_name": "Denver Nuggets",
     "away_id": "13",
     "away_name": "Los Angeles Lakers",
-    "home_score": null,
-    "away_score": null,
-    "completed": false,
+    "home_score": 106,
+    "away_score": 114,
+    "completed": true,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "post",
+    "status": "STATUS_FINAL"
   },
   {
     "id": "401910149",

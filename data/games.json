@@ -5942,12 +5942,12 @@
     "home_name": "LA Clippers",
     "away_id": "11",
     "away_name": "Indiana Pacers",
-    "home_score": null,
-    "away_score": null,
-    "completed": false,
+    "home_score": 124,
+    "away_score": 132,
+    "completed": true,
     "neutral": false,
-    "state": "in",
-    "status": "STATUS_IN_PROGRESS"
+    "state": "post",
+    "status": "STATUS_FINAL"
   },
   {
     "id": "401910159",

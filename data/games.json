@@ -5960,8 +5960,8 @@
     "away_score": null,
     "completed": false,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "in",
+    "status": "STATUS_IN_PROGRESS"
   },
   {
     "id": "401910160",
@@ -5974,8 +5974,8 @@
     "away_score": null,
     "completed": false,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "in",
+    "status": "STATUS_IN_PROGRESS"
   },
   {
     "id": "401910161",
@@ -5988,8 +5988,8 @@
     "away_score": null,
     "completed": false,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "in",
+    "status": "STATUS_IN_PROGRESS"
   },
   {
     "id": "401910162",

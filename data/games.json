@@ -5956,12 +5956,12 @@
     "home_name": "Charlotte Hornets",
     "away_id": "20",
     "away_name": "Philadelphia 76ers",
-    "home_score": null,
-    "away_score": null,
-    "completed": false,
+    "home_score": 107,
+    "away_score": 96,
+    "completed": true,
     "neutral": false,
-    "state": "in",
-    "status": "STATUS_IN_PROGRESS"
+    "state": "post",
+    "status": "STATUS_FINAL"
   },
   {
     "id": "401910160",
@@ -5970,12 +5970,12 @@
     "home_name": "Cleveland Cavaliers",
     "away_id": "18",
     "away_name": "New York Knicks",
-    "home_score": null,
-    "away_score": null,
-    "completed": false,
+    "home_score": 107,
+    "away_score": 100,
+    "completed": true,
     "neutral": false,
-    "state": "in",
-    "status": "STATUS_IN_PROGRESS"
+    "state": "post",
+    "status": "STATUS_FINAL"
   },
   {
     "id": "401910161",
@@ -5984,12 +5984,12 @@
     "home_name": "Orlando Magic",
     "away_id": "23",
     "away_name": "Sacramento Kings",
-    "home_score": null,
-    "away_score": null,
-    "completed": false,
+    "home_score": 136,
+    "away_score": 103,
+    "completed": true,
     "neutral": false,
-    "state": "in",
-    "status": "STATUS_IN_PROGRESS"
+    "state": "post",
+    "status": "STATUS_FINAL"
   },
   {
     "id": "401910162",
@@ -5998,12 +5998,12 @@
     "home_name": "Brooklyn Nets",
     "away_id": "22",
     "away_name": "Portland Trail Blazers",
-    "home_score": null,
-    "away_score": null,
-    "completed": false,
+    "home_score": 112,
+    "away_score": 95,
+    "completed": true,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "post",
+    "status": "STATUS_FINAL"
   },
   {
     "id": "401910163",
@@ -6012,12 +6012,12 @@
     "home_name": "Miami Heat",
     "away_id": "4",
     "away_name": "Chicago Bulls",
-    "home_score": null,
-    "away_score": null,
-    "completed": false,
+    "home_score": 128,
+    "away_score": 122,
+    "completed": true,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "post",
+    "status": "STATUS_FINAL"
   },
   {
     "id": "401910164",
@@ -6026,12 +6026,12 @@
     "home_name": "Minnesota Timberwolves",
     "away_id": "21",
     "away_name": "Phoenix Suns",
-    "home_score": null,
-    "away_score": null,
-    "completed": false,
+    "home_score": 113,
+    "away_score": 119,
+    "completed": true,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "post",
+    "status": "STATUS_FINAL"
   },
   {
     "id": "401910165",
@@ -6040,12 +6040,12 @@
     "home_name": "New Orleans Pelicans",
     "away_id": "29",
     "away_name": "Memphis Grizzlies",
-    "home_score": null,
-    "away_score": null,
-    "completed": false,
+    "home_score": 90,
+    "away_score": 102,
+    "completed": true,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "post",
+    "status": "STATUS_FINAL"
   },
   {
     "id": "401910166",
@@ -6054,12 +6054,12 @@
     "home_name": "San Antonio Spurs",
     "away_id": "15",
     "away_name": "Milwaukee Bucks",
-    "home_score": null,
-    "away_score": null,
-    "completed": false,
+    "home_score": 118,
+    "away_score": 103,
+    "completed": true,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "post",
+    "status": "STATUS_FINAL"
   },
   {
     "id": "401910167",
@@ -6068,12 +6068,12 @@
     "home_name": "Los Angeles Lakers",
     "away_id": "11",
     "away_name": "Indiana Pacers",
-    "home_score": null,
-    "away_score": null,
-    "completed": false,
+    "home_score": 109,
+    "away_score": 108,
+    "completed": true,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "post",
+    "status": "STATUS_FINAL"
   },
   {
     "id": "401910168",
@@ -6082,12 +6082,12 @@
     "home_name": "LA Clippers",
     "away_id": "7",
     "away_name": "Denver Nuggets",
-    "home_score": null,
-    "away_score": null,
-    "completed": false,
+    "home_score": 88,
+    "away_score": 126,
+    "completed": true,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "post",
+    "status": "STATUS_FINAL"
   },
   {
     "id": "401910169",
@@ -6334,6 +6334,76 @@
     "home_name": "LA Clippers",
     "away_id": "9",
     "away_name": "Golden State Warriors",
+    "home_score": null,
+    "away_score": null,
+    "completed": false,
+    "neutral": false,
+    "state": "pre",
+    "status": "STATUS_SCHEDULED"
+  },
+  {
+    "id": "401909097",
+    "start": "2026-12-25T17:00:00+00:00",
+    "home_id": "18",
+    "home_name": "New York Knicks",
+    "away_id": "24",
+    "away_name": "San Antonio Spurs",
+    "home_score": null,
+    "away_score": null,
+    "completed": false,
+    "neutral": false,
+    "state": "pre",
+    "status": "STATUS_SCHEDULED"
+  },
+  {
+    "id": "401909098",
+    "start": "2026-12-25T19:30:00+00:00",
+    "home_id": "2",
+    "home_name": "Boston Celtics",
+    "away_id": "14",
+    "away_name": "Miami Heat",
+    "home_score": null,
+    "away_score": null,
+    "completed": false,
+    "neutral": false,
+    "state": "pre",
+    "status": "STATUS_SCHEDULED"
+  },
+  {
+    "id": "401909099",
+    "start": "2026-12-25T22:00:00+00:00",
+    "home_id": "13",
+    "home_name": "Los Angeles Lakers",
+    "away_id": "20",
+    "away_name": "Philadelphia 76ers",
+    "home_score": null,
+    "away_score": null,
+    "completed": false,
+    "neutral": false,
+    "state": "pre",
+    "status": "STATUS_SCHEDULED"
+  },
+  {
+    "id": "401909100",
+    "start": "2026-12-26T01:00:00+00:00",
+    "home_id": "16",
+    "home_name": "Minnesota Timberwolves",
+    "away_id": "25",
+    "away_name": "Oklahoma City Thunder",
+    "home_score": null,
+    "away_score": null,
+    "completed": false,
+    "neutral": false,
+    "state": "pre",
+    "status": "STATUS_SCHEDULED"
+  },
+  {
+    "id": "401909101",
+    "start": "2026-12-26T03:30:00+00:00",
+    "home_id": "9",
+    "home_name": "Golden State Warriors",
+    "away_id": "7",
+    "away_name": "Denver Nuggets",
     "home_score": null,
     "away_score": null,
     "completed": false,

@@ -6124,12 +6124,12 @@
     "home_name": "Golden State Warriors",
     "away_id": "6",
     "away_name": "Dallas Mavericks",
-    "home_score": null,
-    "away_score": null,
-    "completed": false,
+    "home_score": 118,
+    "away_score": 128,
+    "completed": true,
     "neutral": false,
-    "state": "in",
-    "status": "STATUS_IN_PROGRESS"
+    "state": "post",
+    "status": "STATUS_FINAL"
   },
   {
     "id": "401910172",

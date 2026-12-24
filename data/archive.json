@@ -3886,5 +3886,29 @@
     "away_elo": 1543.4845815126675,
     "home_probability": 0.6909192974969932,
     "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
+  },
+  {
+    "game_id": "401909100",
+    "saved_at": "2026-12-24T06:01:37.937376+00:00",
+    "source_sync": "2026-12-24T06:01:37.936557+00:00",
+    "starts_at": "2026-12-26T01:00:00+00:00",
+    "home_name": "Minnesota Timberwolves",
+    "away_name": "Oklahoma City Thunder",
+    "home_elo": 1557.9049796305417,
+    "away_elo": 1501.6179445975658,
+    "home_probability": 0.6613692403601775,
+    "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
+  },
+  {
+    "game_id": "401909101",
+    "saved_at": "2026-12-24T06:01:37.937382+00:00",
+    "source_sync": "2026-12-24T06:01:37.936557+00:00",
+    "starts_at": "2026-12-26T03:30:00+00:00",
+    "home_name": "Golden State Warriors",
+    "away_name": "Denver Nuggets",
+    "home_elo": 1497.9697388944444,
+    "away_elo": 1535.4445089690803,
+    "home_probability": 0.5323710693047882,
+    "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
   }
 ]

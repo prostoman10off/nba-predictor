@@ -6348,12 +6348,12 @@
     "home_name": "New York Knicks",
     "away_id": "24",
     "away_name": "San Antonio Spurs",
-    "home_score": null,
-    "away_score": null,
-    "completed": false,
+    "home_score": 91,
+    "away_score": 93,
+    "completed": true,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "post",
+    "status": "STATUS_FINAL"
   },
   {
     "id": "401909098",
@@ -6362,12 +6362,12 @@
     "home_name": "Boston Celtics",
     "away_id": "14",
     "away_name": "Miami Heat",
-    "home_score": null,
-    "away_score": null,
-    "completed": false,
+    "home_score": 131,
+    "away_score": 85,
+    "completed": true,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "post",
+    "status": "STATUS_FINAL"
   },
   {
     "id": "401909099",
@@ -6380,8 +6380,8 @@
     "away_score": null,
     "completed": false,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "in",
+    "status": "STATUS_IN_PROGRESS"
   },
   {
     "id": "401909100",

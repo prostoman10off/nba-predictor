@@ -4006,5 +4006,17 @@
     "away_elo": 1559.8859479075074,
     "home_probability": 0.34141832895991436,
     "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
+  },
+  {
+    "game_id": "401910195",
+    "saved_at": "2026-12-25T22:53:08.750055+00:00",
+    "source_sync": "2026-12-25T22:53:08.749245+00:00",
+    "starts_at": "2026-12-27T20:30:00+00:00",
+    "home_name": "Houston Rockets",
+    "away_name": "Oklahoma City Thunder",
+    "home_elo": 1588.729755971641,
+    "away_elo": 1501.6179445975658,
+    "home_probability": 0.6999046091884935,
+    "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
   }
 ]

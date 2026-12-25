@@ -3946,5 +3946,65 @@
     "away_elo": 1495.160977638636,
     "home_probability": 0.47910519879815006,
     "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
+  },
+  {
+    "game_id": "401910190",
+    "saved_at": "2026-12-25T13:43:53.643196+00:00",
+    "source_sync": "2026-12-25T13:43:53.641801+00:00",
+    "starts_at": "2026-12-26T23:00:00+00:00",
+    "home_name": "Brooklyn Nets",
+    "away_name": "New Orleans Pelicans",
+    "home_elo": 1457.2539523759083,
+    "away_elo": 1376.0579198051557,
+    "home_probability": 0.6927036535419074,
+    "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
+  },
+  {
+    "game_id": "401910191",
+    "saved_at": "2026-12-25T13:43:53.643204+00:00",
+    "source_sync": "2026-12-25T13:43:53.641801+00:00",
+    "starts_at": "2026-12-27T00:00:00+00:00",
+    "home_name": "Orlando Magic",
+    "away_name": "Toronto Raptors",
+    "home_elo": 1514.7297746737283,
+    "away_elo": 1456.2472306179636,
+    "home_probability": 0.6641939299856542,
+    "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
+  },
+  {
+    "game_id": "401910192",
+    "saved_at": "2026-12-25T13:43:53.643211+00:00",
+    "source_sync": "2026-12-25T13:43:53.641801+00:00",
+    "starts_at": "2026-12-27T01:00:00+00:00",
+    "home_name": "Chicago Bulls",
+    "away_name": "Detroit Pistons",
+    "home_elo": 1495.9586395890212,
+    "away_elo": 1518.7870504598473,
+    "home_probability": 0.5532910394721965,
+    "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
+  },
+  {
+    "game_id": "401910193",
+    "saved_at": "2026-12-25T13:43:53.643217+00:00",
+    "source_sync": "2026-12-25T13:43:53.641801+00:00",
+    "starts_at": "2026-12-27T01:00:00+00:00",
+    "home_name": "Dallas Mavericks",
+    "away_name": "Phoenix Suns",
+    "home_elo": 1552.5205450985175,
+    "away_elo": 1504.4170389775315,
+    "home_probability": 0.6507400586093736,
+    "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
+  },
+  {
+    "game_id": "401910194",
+    "saved_at": "2026-12-25T13:43:53.643223+00:00",
+    "source_sync": "2026-12-25T13:43:53.641801+00:00",
+    "starts_at": "2026-12-27T03:30:00+00:00",
+    "home_name": "LA Clippers",
+    "away_name": "Memphis Grizzlies",
+    "home_elo": 1385.7568249820179,
+    "away_elo": 1559.8859479075074,
+    "home_probability": 0.34141832895991436,
+    "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
   }
 ]

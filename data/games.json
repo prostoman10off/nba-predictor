@@ -6418,12 +6418,12 @@
     "home_name": "Washington Wizards",
     "away_id": "22",
     "away_name": "Portland Trail Blazers",
-    "home_score": null,
-    "away_score": null,
-    "completed": false,
+    "home_score": 123,
+    "away_score": 113,
+    "completed": true,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "post",
+    "status": "STATUS_FINAL"
   },
   {
     "id": "401910188",
@@ -6436,8 +6436,8 @@
     "away_score": null,
     "completed": false,
     "neutral": false,
-    "state": "pre",
-    "status": "STATUS_SCHEDULED"
+    "state": "in",
+    "status": "STATUS_IN_PROGRESS"
   },
   {
     "id": "401910189",

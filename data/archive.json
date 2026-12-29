@@ -4378,5 +4378,17 @@
     "away_elo": 1575.0563069253265,
     "home_probability": 0.44704163613948245,
     "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
+  },
+  {
+    "game_id": "401910226",
+    "saved_at": "2026-12-29T19:56:38.523686+00:00",
+    "source_sync": "2026-12-29T19:56:38.522696+00:00",
+    "starts_at": "2026-12-31T18:00:00+00:00",
+    "home_name": "Charlotte Hornets",
+    "away_name": "San Antonio Spurs",
+    "home_elo": 1484.3541484790378,
+    "away_elo": 1629.9870539682174,
+    "home_probability": 0.37920060484768037,
+    "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
   }
 ]

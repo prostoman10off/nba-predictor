@@ -4390,5 +4390,101 @@
     "away_elo": 1629.9870539682174,
     "home_probability": 0.37920060484768037,
     "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
+  },
+  {
+    "game_id": "401910227",
+    "saved_at": "2026-12-30T06:22:09.051621+00:00",
+    "source_sync": "2026-12-30T06:22:09.050513+00:00",
+    "starts_at": "2026-12-31T20:00:00+00:00",
+    "home_name": "Atlanta Hawks",
+    "away_name": "Milwaukee Bucks",
+    "home_elo": 1541.5098588881601,
+    "away_elo": 1351.212712453743,
+    "home_probability": 0.8085825599397399,
+    "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
+  },
+  {
+    "game_id": "401910228",
+    "saved_at": "2026-12-30T06:22:09.051628+00:00",
+    "source_sync": "2026-12-30T06:22:09.050513+00:00",
+    "starts_at": "2026-12-31T20:00:00+00:00",
+    "home_name": "Cleveland Cavaliers",
+    "away_name": "LA Clippers",
+    "home_elo": 1481.1683899337236,
+    "away_elo": 1366.815618381138,
+    "home_probability": 0.7317766335613798,
+    "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
+  },
+  {
+    "game_id": "401910229",
+    "saved_at": "2026-12-30T06:22:09.051634+00:00",
+    "source_sync": "2026-12-30T06:22:09.050513+00:00",
+    "starts_at": "2026-12-31T20:00:00+00:00",
+    "home_name": "Indiana Pacers",
+    "away_name": "Orlando Magic",
+    "home_elo": 1502.6843572126127,
+    "away_elo": 1516.342555917798,
+    "home_probability": 0.5662985091398274,
+    "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
+  },
+  {
+    "game_id": "401910230",
+    "saved_at": "2026-12-30T06:22:09.051639+00:00",
+    "source_sync": "2026-12-30T06:22:09.050513+00:00",
+    "starts_at": "2026-12-31T21:00:00+00:00",
+    "home_name": "Minnesota Timberwolves",
+    "away_name": "Denver Nuggets",
+    "home_elo": 1546.645027810815,
+    "away_elo": 1540.7026453612484,
+    "home_probability": 0.5937753860808018,
+    "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
+  },
+  {
+    "game_id": "401910231",
+    "saved_at": "2026-12-30T06:22:09.051644+00:00",
+    "source_sync": "2026-12-30T06:22:09.050513+00:00",
+    "starts_at": "2026-12-31T23:00:00+00:00",
+    "home_name": "Sacramento Kings",
+    "away_name": "Brooklyn Nets",
+    "home_elo": 1344.3307528625135,
+    "away_elo": 1448.497838253168,
+    "home_probability": 0.43677864665958105,
+    "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
+  },
+  {
+    "game_id": "401910232",
+    "saved_at": "2026-12-30T06:22:09.051650+00:00",
+    "source_sync": "2026-12-30T06:22:09.050513+00:00",
+    "starts_at": "2027-01-01T01:00:00+00:00",
+    "home_name": "New Orleans Pelicans",
+    "away_name": "Los Angeles Lakers",
+    "home_elo": 1363.7273529704537,
+    "away_elo": 1610.1820606842473,
+    "home_probability": 0.25477230530524714,
+    "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
+  },
+  {
+    "game_id": "401910233",
+    "saved_at": "2026-12-30T06:22:09.051656+00:00",
+    "source_sync": "2026-12-30T06:22:09.050513+00:00",
+    "starts_at": "2027-01-01T01:00:00+00:00",
+    "home_name": "Oklahoma City Thunder",
+    "away_name": "Miami Heat",
+    "home_elo": 1532.6617663313846,
+    "away_elo": 1539.656095444967,
+    "home_probability": 0.5756949264152611,
+    "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
+  },
+  {
+    "game_id": "401910234",
+    "saved_at": "2026-12-30T06:22:09.051661+00:00",
+    "source_sync": "2026-12-30T06:22:09.050513+00:00",
+    "starts_at": "2027-01-01T02:00:00+00:00",
+    "home_name": "Phoenix Suns",
+    "away_name": "New York Knicks",
+    "home_elo": 1505.4069378273666,
+    "away_elo": 1484.14047849465,
+    "home_probability": 0.6148646531288461,
+    "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
   }
 ]

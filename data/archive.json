@@ -4558,5 +4558,17 @@
     "away_elo": 1630.832909238948,
     "home_probability": 0.28542436191479886,
     "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
+  },
+  {
+    "game_id": "401910241",
+    "saved_at": "2026-12-31T19:49:40.189922+00:00",
+    "source_sync": "2026-12-31T19:49:40.189009+00:00",
+    "starts_at": "2027-01-02T18:00:00+00:00",
+    "home_name": "Charlotte Hornets",
+    "away_name": "Cleveland Cavaliers",
+    "home_elo": 1493.8208911188858,
+    "away_elo": 1481.1683899337236,
+    "home_probability": 0.6030575719784271,
+    "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0"
   }
 ]

@@ -1,9 +1,9 @@
 {
-  "updated_at": "2027-01-01T19:50:43.655460+00:00",
+  "updated_at": "2027-01-02T06:08:37.357573+00:00",
   "model_version": "elo-v1;start=2026-10-20;initial=1500.0;k=20.0;home=60.0",
-  "games_count": 536,
-  "completed_count": 506,
-  "forecasts_count": 16,
-  "archive_count": 390,
+  "games_count": 545,
+  "completed_count": 512,
+  "forecasts_count": 18,
+  "archive_count": 398,
   "timezone": "Asia/Novosibirsk"
 }
